@@ -6,13 +6,13 @@ const inr = (n) => n >= 1e7 ? `â‚¹${(n / 1e7).toFixed(2)} crore` : n >= 1e5 ? `â
 const day = (iso) => new Date(iso + "T00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short" });
 
 const PROJECTS = [
-  ["amazon-india-sales-sql", "SQL analytics", "Star schema and 22 business questions answered in SQL"],
-  ["amazon-india-sales-data-analysis", "Python data analysis", "Cleaning, charts and hypothesis tests"],
-  ["amazon-india-sales-data-science", "Data science", "Leakage audit, demand forecast, customer segments, restock plan"],
-  ["amazon-india-sales-excel-dashboard", "Excel dashboard", "Live-formula workbook with filters, lookup and what-if sheet"],
-  ["amazon-india-sales-bi-dashboard", "BI dashboard", "Interactive Streamlit dashboard and a Power BI guide"],
-  ["amazon-india-sales-website", "Web development", "This page: HTML, CSS and JavaScript without libraries"],
-  ["amazon-india-sales-android-app", "Android app", "Offline Kotlin and Jetpack Compose app for the same numbers"],
+  ["ecommerce-sql-analytics", "SQL analytics", "Star schema and 22 business questions answered in SQL"],
+  ["ecommerce-python-data-analysis", "Python data analysis", "Cleaning, charts and hypothesis tests"],
+  ["ecommerce-sales-forecasting-ml", "Data science", "Leakage audit, demand forecast, customer segments, restock plan"],
+  ["ecommerce-excel-sales-dashboard", "Excel dashboard", "Live-formula workbook with filters, lookup and what-if sheet"],
+  ["ecommerce-streamlit-bi-dashboard", "BI dashboard", "Interactive Streamlit dashboard and a Power BI guide"],
+  ["ecommerce-case-study-website", "Web development", "This page: HTML, CSS and JavaScript without libraries"],
+  ["ecommerce-sales-android-app", "Android app", "Offline Kotlin and Jetpack Compose app for the same numbers"],
 ];
 
 // Line chart with an optional shaded range. rows: [{label, value, low, high, tip}]

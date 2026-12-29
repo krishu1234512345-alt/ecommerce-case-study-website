@@ -4,11 +4,11 @@
 
 This project is a website that explains what the data says, with charts you can touch and a slider you can move.
 
-**[Open the interactive guide](https://krishu1234512345-alt.github.io/amazon-india-sales-website/readme.html)** It explains this project with pictures, small games and a quiz.
+**[Open the interactive guide](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/readme.html)** It explains this project with pictures, small games and a quiz.
 
-**Live website:** https://krishu1234512345-alt.github.io/amazon-india-sales-website/
+**Live website:** https://krishu1234512345-alt.github.io/ecommerce-case-study-website/
 
-[![Interactive guide](images/guide.png)](https://krishu1234512345-alt.github.io/amazon-india-sales-website/readme.html)
+[![Interactive guide](images/guide.png)](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/readme.html)
 
 ## Project definition
 
@@ -85,7 +85,7 @@ Read the first row like this: someone in Mumbai ordered a clothing set in size S
 1. Press the green **Code** button on GitHub, then **Download ZIP**. Unzip it.
 2. Double click **index.html**. It opens in your browser.
 
-No installation is needed. You can also open the [live website](https://krishu1234512345-alt.github.io/amazon-india-sales-website/).
+No installation is needed. You can also open the [live website](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/).
 
 ## Results
 
@@ -106,4 +106,4 @@ A good page shows the most important number first. Here it says that one order l
 
 **Krishna Parekh**, Master of Computer Applications (MCA, IGNOU, First Class) and Bachelor of Computer Applications (First Class). Based in Bhavnagar, Gujarat, India. This is an independent portfolio project on public data. It is not connected to Amazon or the seller.
 
-**One dataset, seven projects:** [SQL Analytics](https://github.com/krishu1234512345-alt/amazon-india-sales-sql) | [Python Data Analysis](https://github.com/krishu1234512345-alt/amazon-india-sales-data-analysis) | [Data Science](https://github.com/krishu1234512345-alt/amazon-india-sales-data-science) | [Excel Dashboard](https://github.com/krishu1234512345-alt/amazon-india-sales-excel-dashboard) | [BI Dashboard](https://github.com/krishu1234512345-alt/amazon-india-sales-bi-dashboard) | [Case Study Website](https://github.com/krishu1234512345-alt/amazon-india-sales-website) | [Android App](https://github.com/krishu1234512345-alt/amazon-india-sales-android-app)
+**One dataset, seven projects:** [SQL Analytics](https://github.com/krishu1234512345-alt/ecommerce-sql-analytics) | [Python Data Analysis](https://github.com/krishu1234512345-alt/ecommerce-python-data-analysis) | [Data Science](https://github.com/krishu1234512345-alt/ecommerce-sales-forecasting-ml) | [Excel Dashboard](https://github.com/krishu1234512345-alt/ecommerce-excel-sales-dashboard) | [BI Dashboard](https://github.com/krishu1234512345-alt/ecommerce-streamlit-bi-dashboard) | [Case Study Website](https://github.com/krishu1234512345-alt/ecommerce-case-study-website) | [Android App](https://github.com/krishu1234512345-alt/ecommerce-sales-android-app)
