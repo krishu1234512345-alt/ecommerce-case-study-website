@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon India Sales Case Study | Krishna Parekh, MCA</title>
+<meta name="description" content="What 128,975 real Amazon.in order lines say about sales, cancellations and stock. A data analytics case study by Krishna Parekh, MCA.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23202a63'/><path d='M4 12V8M8 12V4M12 12V6' stroke='%23ffb52e' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero">
+  <nav aria-label="Main"><a class="name" href="#top">Krishna Parekh, MCA</a><span><a href="#findings">Findings</a><a href="#scenario">Scenario</a><a href="#projects">Projects</a><a href="projects.html">Simple guide</a></span></nav>
+  <div class="hero-in" id="top">
+    <h1>Where an Amazon seller loses money, and how to win it back</h1>
+    <p>I studied three months of real orders from an Indian clothing seller on Amazon.in. Net sales reached <b id="k-net"></b>, but one order line in seven was cancelled.</p>
+    <dl class="kpis" id="kpis"></dl>
+  </div>
+</header>
+<main id="main">
+  <section id="findings">
+    <h2>Sales peaked in early May, then settled lower</h2>
+    <p>The daily average fell 11.5% from April to May and another 2.6% in June.</p>
+    <figure id="trend" class="chart"></figure>
+    <details><summary>Show the numbers</summary><div class="scroll" id="trend-table"></div></details>
+  </section>
+  <section>
+    <div class="row"><h2 id="rank-title"></h2>
+      <div class="seg" role="group" aria-label="Choose view"><button data-v="categories" aria-pressed="true">Category</button><button data-v="states" aria-pressed="false">State</button><button data-v="sizes" aria-pressed="false">Size</button></div></div>
+    <figure id="rank" class="chart"></figure>
+  </section>
+  <section id="scenario" class="tint">
+    <h2>Orders the seller ships cancel more often</h2>
+    <p>Seller-shipped lines cancel at <b id="s-rate"></b> against <b id="a-rate"></b> when Amazon ships. The gap stays after allowing for category, state, month and size. Move the slider to see what closing it could be worth.</p>
+    <label for="gap">Share of the gap closed: <output id="gap-out">50%</output></label>
+    <input id="gap" type="range" min="0" max="100" step="5" value="50">
+    <div class="result"><div><strong id="r-lines"></strong><span>order lines saved in three months</span></div><div><strong id="r-inr"></strong><span>extra net sales, before shipping and Amazon fees</span></div></div>
+    <p class="note">This is a scenario, not a forecast. The data shows an association and cannot prove that changing the shipper is what lowers cancellations.</p>
+  </section>
+  <section>
+    <h2>The next 14 days need about <span id="f-total"></span> units</h2>
+    <p>A simple weekday average beat exponential smoothing and gradient boosting in backtests, with an average error of <span id="f-err"></span>.</p>
+    <figure id="forecast" class="chart"></figure>
+    <h3>Reorder these first</h3>
+    <div class="scroll" id="restock"></div>
+    <p class="note">The stock file has no date, so refresh stock before ordering.</p>
+  </section>
+  <section>
+    <h2>The model that looked too good</h2>
+    <p>Given every column, a cancellation model scores <b id="m-leak"></b>, where 1.0 is perfect. That is a warning, not a win. Quantity and promotion fields are rewritten after an order is cancelled, so the model is reading the answer. With only what is known when the order is placed, the score is <b id="m-true"></b>, a little better than a coin toss. The better business move is to fix seller shipping.</p>
+  </section>
+  <section id="projects">
+    <h2>One dataset, seven projects</h2>
+    <ul class="projects" id="plist"></ul>
+  </section>
+</main>
+<footer>
+  <p>Krishna Parekh, Master of Computer Applications (MCA). Bhavnagar, Gujarat, India. <a id="gh" href="https://github.com/krishu1234512345-alt">GitHub</a></p>
+  <p>Independent portfolio project on public data: <a href="https://www.kaggle.com/datasets/thedevastator/unlock-profits-with-e-commerce-sales-data">E-Commerce Sales Dataset on Kaggle</a>, original author ANil. Orders of one seller from 31 March to 29 June 2022. Not connected to Amazon.</p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<script src="data/summary.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
