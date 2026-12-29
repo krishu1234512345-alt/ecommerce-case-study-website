@@ -8,6 +8,10 @@ This project is a website that explains what the data says, with charts you can 
 
 **Live website:** https://krishu1234512345-alt.github.io/ecommerce-case-study-website/
 
+**[Watch the video tour of all 7 projects](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/video.html)** (6 minutes, with captions)
+
+[![Video tour: Krishna Parekh, seven data projects](images/video-poster.jpg)](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/video.html)
+
 [![Interactive guide](images/guide.png)](https://krishu1234512345-alt.github.io/ecommerce-case-study-website/readme.html)
 
 ## Project definition

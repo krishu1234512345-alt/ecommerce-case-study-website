@@ -1,0 +1,227 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.061
+This is Krishna Parekh.
+
+00:00:02.191 --> 00:00:07.309
+She holds a Master of Computer Applications degree, and she builds data projects.
+
+00:00:08.267 --> 00:00:11.346
+Krishna is from Bhavnagar, in Gujarat, India.
+
+00:00:11.476 --> 00:00:15.315
+She finished her BCA and MCA, both with First Class.
+
+00:00:15.445 --> 00:00:21.237
+She has worked in data entry at a research institute, and at the front desk of an eye care centre.
+
+00:00:21.367 --> 00:00:25.922
+Careful records and clear communication. Now she brings both to data.
+
+00:00:26.867 --> 00:00:30.197
+All seven projects start with one real dataset.
+
+00:00:30.327 --> 00:00:34.584
+A dataset is a big list of facts, like a shop's notebook of bills.
+
+00:00:34.714 --> 00:00:44.727
+This notebook has one lakh, twenty eight thousand, nine hundred and seventy five lines. They come from one Indian clothing shop that sells on Amazon.in.
+
+00:00:45.667 --> 00:00:53.017
+Here is one real line. Someone in Bengaluru bought a kurta for four hundred and six rupees, and it was delivered.
+
+00:00:53.147 --> 00:00:58.852
+Real data is messy. Some prices are blank, and one state can be spelled in many ways.
+
+00:00:58.982 --> 00:01:03.861
+So before any analysis, private details are hidden, and the data is cleaned.
+
+00:01:04.800 --> 00:01:07.335
+Project one. SQL Analytics.
+
+00:01:07.465 --> 00:01:15.350
+A database is like a library where every book has its own shelf. SQL is the language we use to ask it questions.
+
+00:01:16.300 --> 00:01:21.627
+The data used is all one lakh, twenty eight thousand order lines, plus the stock list.
+
+00:01:21.757 --> 00:01:27.544
+Krishna's project arranges them into a star schema and asks twenty two business questions.
+
+00:01:27.674 --> 00:01:32.692
+The outcome: just twenty four percent of the designs bring in eighty percent of the money.
+
+00:01:33.633 --> 00:01:36.672
+It uses SQL, DuckDB and Python.
+
+00:01:36.802 --> 00:01:40.870
+The skills shown are data modelling, joins and window functions.
+
+00:01:41.000 --> 00:01:45.148
+A shop owner can use it to check what sells best before ordering more.
+
+00:01:46.100 --> 00:01:48.931
+Project two. Python Data Analysis.
+
+00:01:49.061 --> 00:01:54.627
+This is detective work. Clean the clues, draw the charts, and test which differences are real.
+
+00:01:55.567 --> 00:02:01.484
+It uses the same order data, after fixing messy state names and spotting blank prices.
+
+00:02:01.614 --> 00:02:04.798
+The outcome is seven charts, and one clear finding.
+
+00:02:04.928 --> 00:02:13.511
+Orders sent by the shop are cancelled more often than orders sent by Amazon. Seventeen and a half percent, against about thirteen.
+
+00:02:14.467 --> 00:02:18.291
+It uses Python, pandas, matplotlib and statsmodels.
+
+00:02:18.421 --> 00:02:22.428
+The skills shown are data cleaning, clear charts and statistics.
+
+00:02:22.558 --> 00:02:27.090
+A marketing or delivery team can use it to decide what to fix first.
+
+00:02:28.033 --> 00:02:31.102
+Project three. Forecasting and Machine Learning.
+
+00:02:31.232 --> 00:02:36.789
+Show a computer many old examples, and it learns to make careful guesses about the next one.
+
+00:02:37.733 --> 00:02:42.482
+It learns from April and May, and is tested on June, which it has never seen.
+
+00:02:42.612 --> 00:02:50.701
+One model looked almost perfect. But it was reading clues that only appear after a cancellation. That is called data leakage.
+
+00:02:50.831 --> 00:03:00.074
+The honest outcome: cancellations are hard to predict, but the fourteen day sales forecast was off by only about eleven percent in tests.
+
+00:03:01.033 --> 00:03:03.283
+It uses Python, and scikit-learn.
+
+00:03:03.413 --> 00:03:08.529
+The skills shown are forecasting, customer grouping, and testing a model honestly.
+
+00:03:08.659 --> 00:03:12.630
+A store manager can use it to reorder clothes before they run out.
+
+00:03:13.567 --> 00:03:16.358
+Project four. Excel Sales Dashboard.
+
+00:03:16.488 --> 00:03:22.677
+Excel is like maths paper with a brain. Change one box, and the answers update by themselves.
+
+00:03:23.633 --> 00:03:28.054
+The order data is grouped into a small table, so the file stays fast.
+
+00:03:28.184 --> 00:03:35.165
+The outcome is one workbook with three hundred and forty five live formulas, four filters, and an item search.
+
+00:03:35.295 --> 00:03:43.326
+A what-if sheet shows that fixing half of the extra cancellations could be worth about five point six lakh rupees in three months.
+
+00:03:44.267 --> 00:03:50.181
+It uses Microsoft Excel, with formulas such as SUMIFS, INDEX and MATCH.
+
+00:03:50.311 --> 00:03:54.169
+The skills shown are dashboards, lookups, and what-if analysis.
+
+00:03:54.299 --> 00:03:58.036
+A manager or accountant can use it with no coding at all.
+
+00:03:59.000 --> 00:04:02.130
+Project five. Business Intelligence Dashboard.
+
+00:04:02.260 --> 00:04:06.122
+Think of a cricket scoreboard. One look tells you what is going on.
+
+00:04:07.067 --> 00:04:13.235
+Over one lakh order lines are added up into sixteen thousand small totals, so every click is quick.
+
+00:04:13.365 --> 00:04:19.090
+The outcome is a live dashboard with six pages, and filters for date, state and product.
+
+00:04:19.220 --> 00:04:22.939
+It also comes with a step by step guide for Power BI.
+
+00:04:23.900 --> 00:04:26.469
+It uses Streamlit, Plotly and Python.
+
+00:04:26.599 --> 00:04:32.267
+The skills shown are choosing key numbers, designing filters, and building for real users.
+
+00:04:32.397 --> 00:04:35.094
+A sales manager can check it every morning.
+
+00:04:36.033 --> 00:04:38.506
+Project six. Case Study Website.
+
+00:04:38.636 --> 00:04:43.787
+It tells the whole data story on one web page, for someone who has only two minutes.
+
+00:04:44.733 --> 00:04:49.414
+It loads only the totals it needs, so the data is smaller than one photo.
+
+00:04:49.544 --> 00:04:55.202
+The outcome is a site that works on phones and laptops, with charts drawn by hand in code.
+
+00:04:55.332 --> 00:04:59.774
+Visitors can move a slider and see what fewer cancellations could be worth.
+
+00:05:00.733 --> 00:05:06.367
+It uses HTML, CSS and JavaScript, with no extra libraries.
+
+00:05:06.497 --> 00:05:11.720
+The skills shown are responsive design, interactive charts and clear storytelling.
+
+00:05:11.850 --> 00:05:16.126
+A busy manager can understand the results without opening a spreadsheet.
+
+00:05:17.067 --> 00:05:19.286
+Project seven. Android App.
+
+00:05:19.416 --> 00:05:21.790
+It puts the shop's numbers in your pocket.
+
+00:05:22.733 --> 00:05:26.558
+The totals are packed inside the app, so it works with no internet.
+
+00:05:26.688 --> 00:05:31.642
+The outcome is five screens: home, products, states, forecast and restock.
+
+00:05:31.772 --> 00:05:36.523
+The restock screen shows which clothes are almost sold out, and how many to order.
+
+00:05:37.467 --> 00:05:39.905
+It uses Kotlin and Jetpack Compose.
+
+00:05:40.035 --> 00:05:44.767
+The skills shown are mobile screens, offline data, and automatic testing.
+
+00:05:44.897 --> 00:05:48.428
+A worker can check what to reorder while standing at the shelf.
+
+00:05:49.367 --> 00:05:51.123
+So what did the data say?
+
+00:05:51.253 --> 00:05:54.553
+The shop kept about seven crore rupees in three months.
+
+00:05:54.683 --> 00:05:57.271
+But one order line in seven was cancelled.
+
+00:05:57.401 --> 00:06:02.034
+The advice is simple. Improve shipping, and restock the best sellers first.
+
+00:06:03.000 --> 00:06:09.877
+Every project is on Krishna's GitHub, with its code, its data, and an interactive guide in simple words.
+
+00:06:10.007 --> 00:06:12.974
+You can download any project and try it yourself.
+
+00:06:13.104 --> 00:06:14.676
+Thank you for watching.
+
